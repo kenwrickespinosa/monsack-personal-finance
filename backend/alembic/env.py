@@ -8,6 +8,8 @@ from alembic import context
 from backend.core.db import Base
 from backend.core.config import get_settings
 
+from backend.models import User, Category, SubCategory
+
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
 config = context.config
